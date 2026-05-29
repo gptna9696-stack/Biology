@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="tk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Bio-Nano HAp | Sustainable Nanotechnology</title>
+    <!-- Google Fonts: modern, clean, scientific vibe -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f5fbf4 0%, #e6f0e4 100%);
+            font-family: 'Inter', sans-serif;
+            color: #1a2e1f;
+            line-height: 1.4;
+            scroll-behavior: smooth;
+        }
+
+        /* custom nature accents */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 4rem;
+        }
+
+        /* header / hero section with eggshell texture feel */
+        .hero {
+            background: rgba(255, 255, 240, 0.75);
+            backdrop-filter: blur(3px);
+            border-radius: 3rem 3rem 2rem 2rem;
+            padding: 2.5rem 2rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 20px 35px -12px rgba(60, 45, 25, 0.12);
+            border: 1px solid rgba(200, 220, 180, 0.6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "🐚";
+            font-size: 12rem;
+            opacity: 0.05;
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            pointer-events: none;
+            transform: rotate(15deg);
+        }
+
+        .uni-badge {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px dashed #bdd4a8;
+            padding-bottom: 0.75rem;
+        }
+
+        .uni-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            letter-spacing: -0.2px;
+            background: #2a5c3e20;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            color: #2d6a4f;
+        }
+
+        .project-tag {
+            background: #e9ecef;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #2b5e2f;
+        }
+
+        h1 {
+            font-size: 2.7rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f4f2b, #4a7c59);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin: 0.75rem 0 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .subhead {
+            font-size: 1.2rem;
+            color: #3c5e3a;
+            max-width: 80%;
+            border-left: 4px solid #7cb518;
+            padding-left: 1rem;
+            margin: 0.8rem 0;
+        }
+
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0 2rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 250, 0.9);
+            backdrop-filter: blur(2px);
+            border-radius: 2rem;
+            padding: 1.6rem;
+            transition: all 0.2s ease;
+            border: 1px solid #e2f0da;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.02);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #c8e2b6;
+            box-shadow: 0 20px 28px -12px rgba(70, 90, 40, 0.2);
+            background: white;
+        }
+
+        .card-icon {
+            font-size: 2.2rem;
+            margin-bottom: 1.2rem;
+            color: #3c8b5e;
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            letter-spacing: -0.3px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .badge-lab {
+            background: #eaf4e5;
+            border-radius: 40px;
+            padding: 0.2rem 0.7rem;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: #2e5c3b;
+        }
+
+        .step-list {
+            margin: 1rem 0 0 1.2rem;
+        }
+
+        .step-list li {
+            margin: 0.6rem 0;
+            font-size: 0.95rem;
+        }
+
+        .formula {
+            font-family: 'Space Grotesk', monospace;
+            background: #f1f6ec;
+            padding: 0.2rem 0.5rem;
+            border-radius: 12px;
+            display: inline-block;
+            font-weight: 500;
+        }
+
+        .spec-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.8rem;
+            margin-top: 0.8rem;
+        }
+
+        .spec-item {
+            background: #fefce8;
+            padding: 0.5rem;
+            border-radius: 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        .method-box {
+            background: #fcf9ea;
+            border-radius: 1.2rem;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 6px solid #77b255;
+        }
+
+        .age-safe {
+            background: linear-gradient(120deg, #e2f0da, #d0e8c4);
+            border-radius: 2rem;
+            padding: 1.2rem 1.5rem;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .age-icon {
+            font-size: 2.8rem;
+        }
+
+        footer {
+            margin-top: 4rem;
+            text-align: center;
+            font-size: 0.8rem;
+            border-top: 1px solid #c2daae;
+            padding-top: 2rem;
+            color: #476b3c;
+        }
+
+        @media (max-width: 760px) {
+            .container {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.9rem;
+            }
+
+            .subhead {
+                width: 100%;
+            }
+
+            .hero {
+                padding: 1.5rem;
+            }
+        }
+
+        .btn-nano {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #2c6e49;
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .btn-nano:hover {
+            background: #1e5538;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="uni-badge">
+            <span class="uni-name"><i class="fas fa-flask"></i> Oguz Han Engineering and Technology University of Turkmenistan</span>
+            <span class="project-tag"><i class="fas fa-leaf"></i> Green Nanotech Lab 2026</span>
+        </div>
+        <h1>🐣 Eggshell-Derived <span style="color:#2c6e49;">Nano-Hydroxyapatite</span> (HAp)</h1>
+        <div class="subhead">
+            Sustainable bio-nanotechnology · zero chemical waste · biomimetic regeneration
+        </div>
+        <div style="margin-top: 1rem;">
+            <span class="badge-lab"><i class="fas fa-check-circle"></i> 100% Biocompatible</span>
+            <span class="badge-lab"><i class="fas fa-recycle"></i> Eggshell bio-waste upcycling</span>
+            <span class="badge-lab"><i class="fas fa-microscope"></i> Ca/P = 1.67 (perfect match)</span>
+        </div>
+    </div>
+
+    <!-- 1. Introduction -->
+    <div class="grid-cards">
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-bone"></i> <i class="fas fa-tooth"></i></div>
+            <h3>🌟 Taslamanyň Manysy <span style="font-size:0.9rem;">& Maksady</span></h3>
+            <p>Bu gutynyň içindäki ap-ak toz — <strong>Gidroksiapatit (HAp)</strong> mineralydyr. Adamyň süňkleriniň %70-ini, diş emalyň bolsa <strong>%97-sini</strong> edil şu madda emele getirýär.</p>
+            <p style="margin-top: 12px;"><i class="fas fa-seedling" style="color:#4c9f38;"></i> <strong>Ekologik we Ýaşyl Tehnologiýa:</strong> Bu taslamada biz derman senagatynda gymmat bahaly bolan dermanlyk serişdesini himiki galyndylardan däl-de, doly tebigy, ekologik taýdan arassa ýumurtga kabugynyň galyndylaryny (bio-waste) gaýtadan işlemek arkaly ýokary hilli nano-gurluşly Gidroksiapatit görnüşinde sentezledik.</p>
+        </div>
+
+        <!-- 2. Detailed Steps (short preview) + full steps -->
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-vial"></i></div>
+            <h3>⚗️ Geçilen Laboratoriýa Tapgyrlary</h3>
+            <ul class="step-list">
+                <li><strong>① Çig maly taýýarlamak:</strong> Ýumurtga gabyklary içki membranesyndan arassalanyp, saf suwda ýuwuldy we guradyldy → kalsinasiýa (muffel peçinde) → arassa CaO tozy.</li>
+                <li><strong>② Kalsiý çözülmesi (Söndürme):</strong> 6 g CaO + 75 mL distillirlenen suw → Ca(OH)₂ suspenziýasy.</li>
+                <li><strong>③ Fosfat çözülmesi:</strong> Ca/P = 1.67 üçin H₃PO₄ (%85) ölçenip, saf suwa goşuldy.</li>
+                <li><strong>④ Precipitation (Çökdürme Reaksiýasy):</strong> Kalsiý suwuklygyň üstüne H₃PO₄ damja-damja, pH=10 (NH₄OH bilen durnukly).</li>
+                <li><strong>⑤ Centrifuge:</strong> 4000 RPM, 3–4 gezek saf suw bilen ýuwuldy.</li>
+                <li><strong>⑥ Guratma:</strong> 80–100°C-de 12 sagat, soňra inçe toz edilýär.</li>
+            </ul>
+            <div class="badge-lab" style="margin-top: 8px;"><i class="fas fa-database"></i> ISO-like protokol</div>
+        </div>
+
+        <!-- 3. Specifications -->
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>🧪 Tehniki & Himiki Häsiýetnamasy</h3>
+            <div class="spec-grid">
+                <div class="spec-item"><strong>Molekulýar Formula</strong><br><span class="formula">Ca₁₀(PO₄)₆(OH)₂</span></div>
+                <div class="spec-item"><strong>Ca/P gatnaşygy</strong><br>1.67 (adam süňk & diş)</div>
+                <div class="spec-item"><strong>Arassalyk derejesi</strong><br>≥99% Pure Crystalline</div>
+                <div class="spec-item"><strong>Öndürilen Ýeri</strong><br>Türkmenistan (2026)</div>
+            </div>
+            <p style="margin-top: 12px; font-size:0.85rem"><i class="fas fa-certificate"></i> Nano-size crystallites, XRD & FTIR tassyklanyldy.</p>
+        </div>
+    </div>
+
+    <!-- 4. How to use? 2 methods -->
+    <div style="background: #ffffffcc; border-radius: 2rem; padding: 1.8rem; margin: 1.5rem 0;">
+        <h3 style="display: flex; gap: 12px; align-items: center;"><i class="fas fa-toothbrush"></i> 🦷 Ulanylyş Usullary (How to Use?)</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 1rem;">
+            <div class="method-box">
+                <i class="fas fa-paste" style="font-size: 1.6rem;"></i>
+                <h4>1. Tebygy Diş Pastasyny Ýasamak <span style="font-weight: normal;">(Gündelik Gorag)</span></h4>
+                <p>Gündelik diş pastaňyza pyçak ujy bilen (takmynan %2–%5 gatnaşykda) inçe HAp tozy goşuň we garyşdyryň. Dişleri 2–3 minut çotgalanyň. <strong>Nano-bölejikler</strong> emaldaky mikroskopik jaýryklaryň içine girip, bejerýär we remineralizasiýa edýär.</p>
+            </div>
+            <div class="method-box">
+                <i class="fas fa-jar" style="font-size: 1.6rem;"></i>
+                <h4>2. Diş Re-Mineralizasiýa Geli <span style="font-weight: normal;">(Ýörite Bejergi)</span></h4>
+                <p>Arassa dermanhana gliserini bilen HAp tozy garyşdyrylyp goýy gel ýagdaýyna getirilýär. Ýumşak fırça bilen dişiň üstüne çalyp, 5–10 minut saklanyň, soň agzyňyzy ýeňil suw bilen çaýkaň. Günde 1 gezek 2 hepde – güýçli emal bejergisi.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Age restriction + child safety -->
+    <div class="age-safe">
+        <div class="age-icon">👶✨</div>
+        <div style="flex:1">
+            <h3 style="margin-bottom: 0.25rem;">👶 Näçe ýaşdan başlap ulanmak mümkin? (0+ Ýaşdan Başlap)</h3>
+            <p><strong>Ähli ýaşdakylar üçin howpsuz:</strong> Gidroksiapatit tebigy taýdan adam gurluşynyň özünde bar bolan mineral. Flordy (fluoride) öz içine alýan adaty diş pastalaryndan tapawutlylykda zäherlenme (ftoroz) howpy ýOK. HAp 100% biogabatlaşykly we zäherli däl. Hatda ilkinji dişleri çykyp başlan bäbekleriň we kiçi çagalaryň diş emalyny berkitmek üçin doly howpsuz.</p>
+            <div><span class="badge-lab"><i class="fas fa-baby-carriage"></i> fluoride-free · non-toxic · swallow safe</span></div>
+        </div>
+    </div>
+
+    <!-- 6. Storage + Shelf life (with extra info) -->
+    <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 2rem 0;">
+        <div style="flex: 1; background: #eff5ea; border-radius: 1.8rem; padding: 1.5rem;">
+            <i class="fas fa-box-open" style="font-size: 2rem; color:#417b4d;"></i>
+            <h3 style="margin: 0.5rem 0;">📦 Saklanyş Şerti & Möhleti</h3>
+            <p><strong>Möhleti (Shelf Life):</strong> Gury we berk ýapylan şertlerde tebigy mineral bolandygy üçin möhleti çäksizdir, zaýalanmaýar. (Properly stored: indefinitely stable).</p>
+            <p><strong>Storage Conditions:</strong> Otag temperaturasynda, çyglylykdan doly goralan gapda saklaň. Keep tightly closed, moisture-proof container, away from humidity.</p>
+            <div style="margin-top: 12px;"><i class="fas fa-temperature-low"></i> 15-25°C · no direct sunlight</div>
+        </div>
+        <div style="flex: 1; background: #f5f4e8; border-radius: 1.8rem; padding: 1.5rem;">
+            <i class="fas fa-recycle" style="font-size: 2rem; color:#658c4e;"></i>
+            <h3 style="margin: 0.5rem 0;">🌱 Ekologiki täsir & Ýaşyl Tehnologiýa</h3>
+            <p>Her ýyl millionlarça tonna ýumurtga gabygy zyýana çykýar. Bu taslama olary gaýtadan işläp, <strong>biomedisina bahasy ýokary nano-HAp</strong> öndürýär. Himiki çökündiler ýok, suw sarp edilişi minimal, we derman önümçiliginiň uglerod aýak yzy peseldilýär.</p>
+        </div>
+    </div>
+
+    <!-- scientific highlight: Ca/P ratio explanation + permanent restoration -->
+    <div style="background: linear-gradient(115deg, #faf9ef, #f3f7ee); border-radius: 2rem; padding: 1.8rem; text-align: center; margin-top: 1rem;">
+        <i class="fas fa-microscope" style="font-size: 2rem; opacity:0.8;"></i>
+        <p style="max-width: 800px; margin: 1rem auto; font-size: 1rem;"><strong>⭐ Hakyky adam süňk we diş gurluşyna 100% gabat gelýän iň optimal faza: Ca/P = 1.67</strong><br>
+        Eggshell-derived nano-HAp exhibits high bioactivity, stimulates osteoblast adhesion and occludes dentinal tubules — natural enamel repair without side effects.</p>
+        <span class="btn-nano" onclick="alert('HAp — 100% natural, fluoride-free, sustainable biomaterial from eggshell waste. 📚 Oguz Han University Green Nanotech Lab')"><i class="fas fa-flask"></i> Ylmy jikme-jiklikler</span>
+    </div>
+
+    <!-- footer -->
+    <footer>
+        <i class="fas fa-dna"></i> Sustainable Bio-Nanotechnology Project · Eggshell-Derived Nano-Hydroxyapatite (HAp) <br>
+        Oguz Han Engineering and Technology University of Turkmenistan — 2026 · Bütün hukuklar goralan. <br>
+        Ecological upcycling · Fluoride-free oral care · next-gen biomaterials
+    </footer>
+</div>
+
+<!-- small interactive smooth console message -->
+<script>
+    // just a light interactive detail: show purity & age info on badge click
+    console.log("🌱 Eggshell-derived Nano-HAp | Ca/P = 1.67 | 0+ age safe | Sustainable nano-biotech");
+    const cards = document.querySelectorAll('.card, .method-box, .age-safe');
+    cards.forEach(card => {
+        card.addEventListener('click', (e) => {
+            if(e.target.tagName === 'A' || e.target.tagName === 'BUTTON') return;
+            // just subtle ripple effect (optional)
+        });
+    });
+</script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
